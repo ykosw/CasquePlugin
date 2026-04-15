@@ -167,7 +167,10 @@ Plugin développé pour serveur survie custom.
 
 ## 🤝 Support
 
-En cas de problème :
+- **Développeur** : SEBmyG
+- **Site web** : 
+- **Contact (discord)** : sebmyg
+
 1. Vérifiez la console pour les erreurs
 2. Consultez le fichier `config.yml`
 3. Testez avec `/casques help`
