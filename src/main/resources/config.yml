@@ -1,0 +1,93 @@
+# Configuration du plugin Casques Métiers
+
+# Messages
+messages:
+  prefix: "&8[&6⛏&8] &eCasques &8»"
+  no-permission: "&cVous n'avez pas la permission!"
+  config-reloaded: "&aConfiguration rechargée!"
+  casque-received: "&aVous avez reçu le casque de {type}!"
+  fuel-depleted: "&cVotre casque n'a plus de combustible!"
+  fuel-consumed: "&e1 {fuel} consommé - {time} restant"
+  helmet-equipped: "&aCasque de {type} équipé!"
+  helmet-unequipped: "&cEffets du casque retirés"
+  player-not-found: "&cJoueur introuvable: {player}"
+  casque-given: "&aCasque donné à {player}"
+  restriction-not-met: "&cConditions non remplies pour utiliser ce casque!"
+
+# Configuration des casques
+casques:
+  # Casque du Mineur
+  mineur:
+    name: "&7⛏ &fCasque du Mineur"
+    material: IRON_HELMET
+    custom-model-data: 1000
+    lore:
+      - "&7Vision nocturne souterraine"
+      - "&7Combustible: Charbon"
+      - "&e1 charbon = 1 minute"
+    enchantments:
+      - "DURABILITY:3"
+    effect:
+      type: NIGHT_VISION
+      level: 1
+      duration: 60  # secondes
+    fuel:
+      material: COAL
+      name: "Charbon"
+    restrictions:
+      enabled: true
+      max-light-level: 7
+      max-y-level: 60
+
+  # Casque du Bûcheron
+  bucheron:
+    name: "&2🪓 &fCasque du Bûcheron"
+    material: LEATHER_HELMET
+    custom-model-data: 1001
+    lore:
+      - "&7Vitesse de coupe accélérée"
+      - "&7Combustible: Cuir"
+      - "&e1 cuir = 1 minute"
+    enchantments:
+      - "DURABILITY:3"
+    effect:
+      type: HASTE
+      level: 2
+      duration: 60
+    fuel:
+      material: LEATHER
+      name: "Cuir"
+    restrictions:
+      enabled: false
+
+  # Casque du Constructeur
+  constructeur:
+    name: "&b🏗 &fCasque du Constructeur"
+    material: GOLDEN_HELMET
+    custom-model-data: 1002
+    lore:
+      - "&7Agilité de construction"
+      - "&7Combustible: Argile"
+      - "&e1 argile = 1 minute"
+    enchantments:
+      - "DURABILITY:3"
+    effect:
+      type: JUMP_BOOST
+      level: 2
+      duration: 60
+    fuel:
+      material: CLAY_BALL
+      name: "Argile"
+    restrictions:
+      enabled: false
+
+# Paramètres généraux
+settings:
+  debug-mode: false
+  auto-fuel-consumption: true
+  check-interval: 20  # ticks (1 seconde)
+  
+# GUI Configuration
+gui:
+  title: "&6⛏ Casques Métiers"
+  size: 27  # Multiple de 9

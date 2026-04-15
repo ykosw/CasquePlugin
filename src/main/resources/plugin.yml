@@ -1,0 +1,31 @@
+name: Casques
+version: '${project.version}'
+description: Système de casques métiers pour serveur Minecraft
+main: com.jeansebastian.casques.CasquesPlugin
+api-version: '1.21'
+author: JeanSebastian
+website: https://github.com/jeansebastian
+
+commands:
+  casques:
+    description: Commande principale du plugin Casques
+    usage: /<command> [gui|give|help]
+    permission: casques.use
+    permission-message: Vous n'avez pas la permission d'utiliser cette commande.
+
+permissions:
+  casques.use:
+    description: Permission d'utiliser les commandes de base
+    default: true
+  casques.admin:
+    description: Permission d'administrer le plugin et donner des casques
+    default: op
+  casques.mineur:
+    description: Permission d'obtenir le casque de mineur
+    default: true
+  casques.bucheron:
+    description: Permission d'obtenir le casque de bûcheron
+    default: true
+  casques.constructeur:
+    description: Permission d'obtenir le casque de constructeur
+    default: true
